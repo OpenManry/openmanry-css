@@ -69,3 +69,12 @@
         --foto: url("https://dcdn-us.mitiendanube.com/stores/006/510/342/media/24a573bb-imagendechatgpt4dic202616_26_32/avif/1254.avif");
     }
 }
+/* IMAGEN COMPLETA SIN RECORTES */
+
+@media (min-width: 992px) {
+    .desktop-dropdown-container::after {
+        background-size: contain !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+    }
+}
