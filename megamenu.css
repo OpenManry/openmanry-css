@@ -1,0 +1,71 @@
+/* OPEN MANRY - MEGAMENU */
+
+@media (min-width: 768px) {
+
+    .desktop-dropdown {
+        background: #ffffff !important;
+        border-bottom: 3px solid #615044;
+        box-shadow: 0 8px 20px #0002;
+    }
+
+    .desktop-dropdown-container {
+        padding-top: 25px !important;
+        padding-bottom: 25px !important;
+    }
+
+    .desktop-list-subitems .nav-list-link-heading {
+        color: #615044 !important;
+        font-weight: 700 !important;
+        font-size: 14px !important;
+        letter-spacing: 1px;
+        margin-bottom: 12px !important;
+    }
+
+    .desktop-list-subitems .list-subitems a {
+        color: #615044 !important;
+        font-size: 13px !important;
+        transition: background .2s, padding .2s;
+    }
+
+    .desktop-list-subitems .list-subitems a:hover {
+        background: #f3f1ed;
+        padding-left: 8px;
+        color: #463c33 !important;
+    }
+}
+
+/* IMAGENES DINAMICAS */
+
+@media (min-width: 992px) {
+
+    .desktop-dropdown-container {
+        position: relative;
+        --foto: url("https://dcdn-us.mitiendanube.com/stores/006/510/342/media/0ccff20a-imagendechatgpt4dic202616_26_14/avif/1254.avif");
+    }
+
+    .desktop-dropdown-container::after {
+        content: "";
+        position: absolute;
+        right: 40px;
+        top: 30px;
+        bottom: 30px;
+        width: 32%;
+        background-image: var(--foto);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        pointer-events: none;
+    }
+
+    .desktop-dropdown-container:has(li:hover > a[href*="/calzado/"]) {
+        --foto: url("https://dcdn-us.mitiendanube.com/stores/006/510/342/media/df440b97-imagendechatgpt4dic202616_31_18/avif/1254.avif");
+    }
+
+    .desktop-dropdown-container:has(li:hover > a[href*="/equipamiento/"]) {
+        --foto: url("https://dcdn-us.mitiendanube.com/stores/006/510/342/media/2c43e77d-imagendechatgpt4dic202616_26_27/avif/1254.avif");
+    }
+
+    .desktop-dropdown-container:has(li:hover > a[href*="/accesorios/"]) {
+        --foto: url("https://dcdn-us.mitiendanube.com/stores/006/510/342/media/24a573bb-imagendechatgpt4dic202616_26_32/avif/1254.avif");
+    }
+}
