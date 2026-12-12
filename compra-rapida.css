@@ -1,1 +1,73 @@
+/* OPEN MANRY - COMPRA RAPIDA */
 
+.quickshop-details {
+    color: #615044 !important;
+    gap: 12px !important;
+}
+
+.quickshop-details .quickshop-name {
+    color: #615044 !important;
+    font-size: 26px !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    margin: 0 0 8px !important;
+}
+
+.quickshop-details .quickshop-price-container,
+.quickshop-details .js-price-display {
+    color: #615044 !important;
+    font-size: 30px !important;
+    font-weight: 700 !important;
+}
+
+.quickshop-form .form-label {
+    color: #615044 !important;
+    font-size: 14px !important;
+}
+
+.quickshop-form .btn-variant {
+    border-radius: 0 !important;
+    border: 1px solid #cbc5bd !important;
+    color: #615044 !important;
+}
+
+.quickshop-form .btn-variant.selected {
+    background: #615044 !important;
+    border-color: #615044 !important;
+    color: #fff !important;
+}
+
+.quickshop-form .btn-variant-color {
+    padding: 3px !important;
+}
+
+.quickshop-form .btn-primary {
+    background: #615044 !important;
+    color: #fff !important;
+    border-radius: 0 !important;
+    font-weight: 700 !important;
+    min-height: 46px !important;
+}
+
+.quickshop-form .btn-primary:hover {
+    background: #463c33 !important;
+}
+
+.quickshop-form input {
+    border-radius: 0 !important;
+}
+
+@media (max-width: 767px) {
+    .quickshop-details {
+        gap: 8px !important;
+    }
+
+    .quickshop-details .quickshop-name {
+        font-size: 20px !important;
+    }
+
+    .quickshop-details .quickshop-price-container,
+    .quickshop-details .js-price-display {
+        font-size: 24px !important;
+    }
+}
