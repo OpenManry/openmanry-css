@@ -42,3 +42,37 @@ border-radius:0!important
 font-size:20px!important
 }
 }
+.quickshop-price-container,
+.quickshop-price-container .js-price-display{
+font-size:26px!important
+}
+
+.quickshop-form .js-product-variants-group:not(.js-color-variants-container){
+display:grid!important;
+grid-template-columns:repeat(auto-fit,minmax(38px,1fr));
+gap:5px!important
+}
+
+.quickshop-form .js-product-variants-group:not(.js-color-variants-container)>.form-label{
+grid-column:1/-1;
+margin-bottom:3px!important
+}
+
+.quickshop-form .js-product-variants-group:not(.js-color-variants-container)>.btn-variant{
+width:100%!important;
+min-width:0!important;
+margin:0!important;
+padding:6px 0!important;
+text-align:center!important
+}
+
+.quickshop-form .product-detail-variants-group-spaced{
+margin-bottom:12px!important
+}
+
+@media(max-width:767px){
+.quickshop-price-container,
+.quickshop-price-container .js-price-display{
+font-size:24px!important
+}
+}
